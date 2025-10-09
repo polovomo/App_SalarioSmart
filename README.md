@@ -94,7 +94,7 @@ public class SalarioActivity extends Activity {
 ```
 ----
 
-🎨 Layout
+## 🎨 Layout
 
 O layout deve conter:
 
@@ -114,7 +114,7 @@ O RadioGroup garante que apenas uma opção seja selecionada por vez.
 
 ----
 
-📝 Como Usar
+## 📝 Como Usar
 
 Digite o salário atual no campo de texto.
 
@@ -128,7 +128,7 @@ O novo salário reajustado será exibido em uma janela de diálogo.
 ----
 
 
-💡 Possíveis Melhorias
+## 💡 Possíveis Melhorias
 
 Validar se o campo salário não está vazio ou inválido antes de calcular
 
@@ -144,7 +144,7 @@ Melhorar a interface visual com Material Design
 
 ----
 
-👩‍💻 Autor / Equipe
+## 👩‍💻 Autor / Equipe
 
 Nome: Andrei Jaeger
 Instituição: Curso Técnico em Informática – Escola Ulbras São Lucas
@@ -153,14 +153,14 @@ Professor: Jeferson Leon
 
 ----
 
-📚 Licença
+## 📚 Licença
 
 Este projeto foi desenvolvido para fins educacionais.
 Você pode modificar, reutilizar e distribuir livremente o código, mantendo os devidos créditos.
 
 ----
 
-🚀 Let's Code!
+## 🚀 Let's Code!
 "A melhor forma de aprender é construindo. Então... bora codar!"
 
 
