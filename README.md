@@ -34,7 +34,7 @@ Ideal para quem está começando a aprender desenvolvimento Android e quer prati
 
 ## 📱 Estrutura do Projeto
 
-´´´
+```
 app/
 ├── java/
 │ └── br/seuapp/calculasalario/
@@ -46,12 +46,13 @@ app/
 │ └── strings.xml
 └── AndroidManifest.xml
 
-´´´
+```
 ----
 
 ## 🧩 Código Principal
 
-```java
+```
+java
 public class SalarioActivity extends Activity {
 
     RadioGroup rgopcoes;
@@ -90,7 +91,7 @@ public class SalarioActivity extends Activity {
         });
     }
 }
-
+```
 ----
 
 🎨 Layout
